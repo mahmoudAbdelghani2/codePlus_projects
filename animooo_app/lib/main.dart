@@ -1,7 +1,10 @@
 import 'package:animooo_app/presentation/views/splash_screen.dart';
+import 'package:animooo_app/service/get_it_service.dart';
 import 'package:flutter/material.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await setupGetIt();
   runApp(const MyApp());
 }
 
